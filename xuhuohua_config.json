@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "name": "人间的面",
+      "contacts": [
+        "张孟成",
+        "发搜啊几",
+        "半夏",
+        "l刘杰",
+        "xdy",
+        "关山难越"
+      ],
+      "message": "[自动程序robot发送]续火花咯！",
+      "cookie_path": "douyin_cookies.txt"
+    }
+  ],
+  "active_user_index": 0,
+  "send_time": "17:20"
+}
